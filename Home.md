@@ -22,7 +22,6 @@
 -   \[\[SamUserToolsDesign\]\]
 -   [SAM Tools for End
     Users](https://cdcvs.fnal.gov/redmine/documents/843)
--   \[\[Using fife_utils in your python scripts\]\]
 
 ### Internal stuff
 
