@@ -178,15 +178,23 @@ whether or not it is listed here.
     trace
 
 In addition you can specify **one** of the following flags that specify
-multiple-file/SAM consumer behavior
+data management consumer behavior
 
--   ifdh_art = True --- use an ifdh_art mainline --- start SAM consumer,
+-   ifdh_art = True --- use an ifdh_art mainline --- start SAM consumer or DataDispatcher worker,
     executable will do getNextFile loop internally
 -   multifile = True --- use the multifile mainline --- Start Sam
     consumer run getNextFile loop with executable run per file with
     filename on end of first executable line
 -   getconfig = true --- like multifile but the file is given with -c
     filename as a config file
+-   data_dispatcher = true --- prefetches file or files and calls the executable with one or more files
+
+If you use the latter (data_dispatcher) the following parameters are avaliable:
+
+-   data_dispatcher_timeout : timeout for fetching files
+-   data_dispatcher_wait_time: time to wait between file fetches
+-   data_dispatcher_wait_limit: max timeouts allowed
+-   data_dispatcher_user: username to use when authenticating to data_dispatcher
 
 You can append a config item with \_0, \_1, \_2.. to specify multiple
 options of ---setup or ---source\
