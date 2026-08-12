@@ -10,7 +10,7 @@
     in dcache
 -   \[\[fife_launch/fife_wrap\]\] : convert simple scripts and
     executables into SAM-friendly jobs. Also
-    \[\[Fife_launch_Reference\]\] and \[\[Running fife_launch Jobs
+    \[\[Fife_launch Reference\]\] and \[\[Running fife_launch Jobs
     locally for debugging\]\]
 -   end-user-SAM scripts : see below:
 -   \[\[Using fife utils in your python scripts\]\]
